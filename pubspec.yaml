@@ -1,0 +1,14 @@
+name: gltfx
+description: glTF 2.0 parser for Dart.
+version: 0.1.0
+repository: https://github.com/dartgfx/gltfx
+topics:
+  - gltf
+  - three-d
+  - graphics
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  gpu_types: ^0.1.0
